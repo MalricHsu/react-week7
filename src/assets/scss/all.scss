@@ -1,0 +1,68 @@
+@import "bootstrap/scss/functions";
+@import "./variables";
+@import "./variables-dark";
+@import "bootstrap/scss/bootstrap.scss";
+
+/* 奶茶色漸層背景 */
+.bg-tea-gradient {
+  background: linear-gradient(135deg, #f7f3e8 0%, #d7c4bb 100%);
+  min-height: 100vh;
+}
+.bg-milk {
+  background-color: #f7f3e8;
+  min-height: 100vh;
+}
+.bg-tea {
+  background: linear-gradient(135deg, #f7f3e8 0%, #d7c4bb 100%);
+}
+
+/* Hero 背景設定 */
+.hero-bg {
+  background-size: cover;
+  background-position: center;
+  filter: brightness(0.6);
+}
+
+/* 熱門商品卡片互動 */
+.product-img {
+  transition: transform 0.5s ease;
+}
+.product-card:hover .product-img {
+  transform: scale(1.05);
+}
+
+/* Category Card 動畫 (Icon 區塊) */
+.category-card {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+.group-hover:hover .category-card {
+  transform: translateY(-5px); /* 輕微上浮 */
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important; /* 加深陰影 */
+}
+
+/* Icon 變色特效 */
+.icon-circle {
+  transition:
+    background 0.3s ease,
+    color 0.3s ease;
+}
+.group-hover:hover .icon-circle {
+  background-color: #333 !important; /* 變成深色背景 */
+}
+.group-hover:hover .bi {
+  color: #fff !important; /* 圖標變白 */
+}
+
+/* 箭頭出現特效 */
+.transition-opacity {
+  transition: opacity 0.3s ease;
+}
+.group-hover:hover .arrow-btn {
+  opacity: 1 !important;
+}
+
+.letter-spacing-1 {
+  letter-spacing: 1px;
+}
